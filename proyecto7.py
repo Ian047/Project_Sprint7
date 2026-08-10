@@ -50,4 +50,4 @@ if build_scatterplot:  # si la casilla de verificación está seleccionada
         title_text='Relación entre el precio y el año del modelo')
 
     # Mostrar el gráfico Plotly
-    fig.show()
+    st.plotly_chart(fig, width='stretch')
